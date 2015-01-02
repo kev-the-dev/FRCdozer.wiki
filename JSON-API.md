@@ -85,6 +85,14 @@
 }
 ```
 # Submission JSON format
+* root response json object
+ * match: a string to describe what match is being scored in this submission. It is up to scorers to decide format of this string. Suggestions are: qual6, quater1match2, semi1match1, final1, etc
+ * team: a number of what [[team|JSON-API#team-json-format]]'s robot is being scored in this submission
+ * elements: an object containing key:value pairs for what game element is being scored and its value (Number, Boolean, or String)
+    * ex: "HighGoals" : 8
+    * ex: "Legit" : true
+    * ex: "Comments" : "Not bad, really getting better!"
+ * _id: assigned by backend to uniquely identify this submission for other requests
 ```json
 {
    "match":"qual1",
