@@ -1,10 +1,3 @@
-| Request type       | Description   |
-| ------------- |:-------------:|
-|  **GET** | returns the game corresponding to **:id** in [[game json format|JSON-format#game-json-format]] |
-| **PUT** | request should include edits to the game with **:id** in [[game json format|JSON-format#game-json-format]], response is edited game is successfully changed |
-| zebra stripes | are neat      |
-
-
 ## /game/:id
 _Where **:id**  is MongoDB ObjectID that corresponds to a game in the database_
 * **GET** returns the game corresponding to **:id** in [[game json format|JSON-format#game-json-format]]
