@@ -5,7 +5,7 @@
  * Name: A short string name for this game Ex: "AerialAssistTeam4118"
  * Description: a longer string for describing the game, who created it, what is is being used for, etc
  * teams: an Array of  [team objects](JSON-API#Team-JSON-format) to store information on the teams that data will be recorded on
- * submissions: an Array of [[team objects|#Submission-JSON-format]], which are the scoring of one robot within one match
+ * submissions: an Array of [[team objects|JSON-API#Submission-JSON-format]], which are the scoring of one robot within one match
 ```json
 {
    "_id":"5495eb1b46fea7c15102dc7f",
