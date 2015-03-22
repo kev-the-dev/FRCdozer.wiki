@@ -3,7 +3,7 @@
 * It's a good idea to start by setting a description, this should be a few sentences describing what this game is for, what team is using it, etc. It will appear on the homepage for your game.
 ![](https://github.com/ironmig/FRCdozer/wiki/editDisc.png)
 
-* Next you should deside what level of access an annoymous users or users who permission is not specified should have. By default, everyone can just view the game, but not change anything about it. You can block people from even seeing it, or allow everyone to edit it!
+* Next you should deside what level of access annoymous users or users whose permission is not specified should have. By default, everyone can just view the game, but not change anything about it. You can block people from even seeing it, or allow everyone to edit it!
 ![](https://github.com/ironmig/FRCdozer/wiki/editDefUser.png)
 
 * You can add other users, such as the scouters on your team, and assign them higher levels of access. Be careful to leave atleast one user with level 4 permission, so you can change other people's permissions in the future.
