@@ -6,7 +6,7 @@
 1. Click the "Register" button to go to the register page
 ![register](https://github.com/ironmig/FRCdozer/wiki/login.png)
 
-1. Create an account with a username and password you will remember (this will be the only account that can edit the game)
+1. Create an account with a username and password you will remember (this will be the only account that can edit the game until you change it)
 ![register](https://github.com/ironmig/FRCdozer/wiki/register.png)
 
 1. Click on your account name in the upper right corner
