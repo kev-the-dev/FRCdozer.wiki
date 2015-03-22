@@ -14,3 +14,6 @@
 
 * You should finnaly define the calcualted metrics of your game. These are calculated bassed off the values of the game elements in a match. For example, you might want a Offense, Defense, and Total score. Just add all of the elements (Numbers and Booleans only) and their associated value. Durring the competition, play around with changing the values of certain elements if you think their value to an alliance has changed. You can add, remove, and change these without any consequences to current data. All previous submissions will be recalcualted with the new metrics!
 ![](https://github.com/ironmig/FRCdozer/wiki/editCalcElements.png)
+
+* IMPORTANT! Remember to click "Save Changes" after making any changes that you want to keep.
+![](https://github.com/ironmig/FRCdozer/wiki/editSaveGame.png)
