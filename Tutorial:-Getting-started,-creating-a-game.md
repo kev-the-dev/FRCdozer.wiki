@@ -20,3 +20,5 @@
 
 1. Congrats! You have made a game, now edit the description, permissions, and other aspects to your liking.
 ![game home](https://github.com/ironmig/FRCdozer/wiki/gamehome.png)
+
+### Now that you've made a game, [learn how to edit it!](./Tutorial:-Editing-a-game)
